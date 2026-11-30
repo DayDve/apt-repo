@@ -27,6 +27,10 @@ interface Package {
   description: string;
   source: string;
   version?: string;
+  /** ISO timestamp of the latest release (when the current version was published) */
+  updated?: string;
+  /** ISO timestamp of when the package was first added to this repo */
+  added?: string;
   longDescription?: string;
   icon?: string;
   group?: string;
@@ -930,6 +934,19 @@ async function servePackageDetail(name: string, ctx: ExecutionContext, env: Env)
   const installCmd = `sudo apt install ${installOf(pkg)}`;
   const aptLink = `apt://${installOf(pkg)}`;
   const longDesc = pkg.longDescription ? escapeHtml(pkg.longDescription) : safeDesc;
+  const dateHtml = (iso?: string): string => {
+    const d = iso ? new Date(iso) : null;
+    return d && !isNaN(d.getTime())
+      ? `<time datetime="${escapeHtml(d.toISOString())}">${escapeHtml(d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }))}</time>`
+      : '';
+  };
+  const updatedHtml = dateHtml(pkg.updated);
+  const addedHtml = dateHtml(pkg.added);
+  const metaLine = [
+    pkg.version ? escapeHtml(pkg.version) : '',
+    updatedHtml ? `updated ${updatedHtml}` : '',
+    addedHtml ? `in repo since ${addedHtml}` : '',
+  ].filter(Boolean).join(' &middot; ');
 
   const iconUrl = pkg.icon ? `${aptOrigin}${escapeHtml(pkg.icon)}` : '';
   const iconHtml = iconUrl
@@ -1043,7 +1060,7 @@ ${sharedHead(env, {
     <div class="detail-icon-wrap">${iconHtml}</div>
     <div>
       <h1>${safeSource ? `<a href="${safeSource}" target="_blank" rel="noopener">${safeName}</a>` : safeName}</h1>
-      ${pkg.version ? `<div class="dver">${escapeHtml(pkg.version)}</div>` : ''}
+      ${metaLine ? `<div class="dver">${metaLine}</div>` : ''}
       <p class="ddesc">${safeDesc}</p>
       ${familyHtml}
     </div>
