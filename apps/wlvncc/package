@@ -29,6 +29,7 @@ check_update() {
 get_version() {
   local current="${1:-}"
   check_update "$current"
+  RELEASE_DATE=$(gh api "repos/any1/wlvncc/commits?per_page=1" --jq '.[0].commit.committer.date' 2>/dev/null || true)
   
   # Return changelog / info link
   echo "See commit history at: https://github.com/any1/wlvncc/commits/master"

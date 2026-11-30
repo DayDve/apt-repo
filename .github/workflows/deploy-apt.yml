@@ -410,26 +410,32 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release list --repo $GITHUB_REPOSITORY --limit 1000 \
-            --json tagName,createdAt > /tmp/releases.json
+          # "upstream" = upstream release date, stored by build.sh as an
+          # invisible marker in the release notes; falls back to our own
+          # publish date for releases built before the marker existed.
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --paginate \
+            --jq '.[] | {tagName: .tag_name, publishedAt: .published_at,
+                         upstream: ((.body // "" | capture("<!-- upstream-date: (?<d>[^ ]+) -->").d) // "")}' \
+            | jq -s '.' > /tmp/releases.json
 
           jq -r '
             [.[] |
               .tagName as $tag |
               ($tag | capture("^(?<app>.+?)-[0-9]")) as $m |
               {app: $m.app, tag: $tag,
-               version: ($tag | ltrimstr($m.app + "-"))}
+               version: ($tag | ltrimstr($m.app + "-")),
+               updated: (if .upstream != "" then .upstream else (.publishedAt // "") end)}
             ] |
             group_by(.app) |
             map(sort_by(.tag) | last) |
             sort_by(.app) |
             .[] |
-            .app + "\t" + .version
+            .app + "\t" + .version + "\t" + .updated
           ' /tmp/releases.json > /tmp/latest-releases.tsv
 
           echo -n '[' > "$GITHUB_WORKSPACE/packages.json"
           first=true
-          while IFS=$'\t' read -r app version; do
+          while IFS=$'\t' read -r app version updated; do
             [ -z "$app" ] && continue
             source_url=$(awk -F'|' -v a="$app" '$1==a{print $2}' /tmp/pkg-info)
             desc=$(awk -F'|' -v a="$app" '$1==a{print $3}' /tmp/pkg-info)
@@ -438,6 +444,10 @@ jobs:
             app_name=$(awk -F'|' -v a="$app" '$1==a{print $11}' /tmp/pkg-info)
             pkg=$(awk -F'|' -v a="$app" '$1==a{print $2}' /tmp/app-pkgmap 2>/dev/null | head -1)
             [ -z "$desc" ] && desc="$app"
+            # Date the package was first added to this repo: oldest commit
+            # touching its package file on the apps branch.
+            added=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=apps/$app/package&sha=apps&per_page=100" \
+              --paginate --jq '.[].commit.committer.date' 2>/dev/null | tail -1 || true)
             long_desc=$(jq -r --arg k "$app" '.[$k].description // empty' /tmp/descriptions.json 2>/dev/null || echo "")
             screenshots="null"
             if [ -d "$GITHUB_WORKSPACE/screenshots/$app" ] && [ "$(ls "$GITHUB_WORKSPACE/screenshots/$app"/* 2>/dev/null | wc -l)" -gt 0 ]; then
@@ -458,9 +468,11 @@ jobs:
             jq -n --arg name "$app" --arg desc "$desc" --arg source "$source_url" \
               --arg long "$long_desc" --arg icon "$icon" \
               --arg group "$group" --arg cats "$cats" --arg version "$version" \
-              --arg pkg "$pkg" --arg app_name "$app_name" \
+              --arg pkg "$pkg" --arg app_name "$app_name" --arg updated "$updated" --arg added "$added" \
               --argjson screenshots "${screenshots:-null}" \
               '{name:$name,description:$desc,source:$source,version:$version}
+               + (if $updated != "" then {updated:$updated} else {} end)
+               + (if $added != "" then {added:$added} else {} end)
                + (if $long != "" then {longDescription:$long} else {} end)
                + (if $icon != "" then {icon:$icon} else {} end)
                + (if $screenshots != null then {screenshots:$screenshots} else {} end)

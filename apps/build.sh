@@ -56,22 +56,26 @@ gh_api_retry() {
 
 # gh_tag_ahead: Fetches latest tag, HEAD SHA, and ahead count
 # Usage: gh_tag_ahead <owner/repo>
-# Sets: LATEST_TAG, HEAD_SHA, AHEAD_COUNT
+# Sets: LATEST_TAG, HEAD_SHA, AHEAD_COUNT, RELEASE_DATE (HEAD commit date)
 gh_tag_ahead() {
-  local repo="$1"
+  local repo="$1" head_info
   LATEST_TAG=$(gh_api_retry "repos/$repo/tags" --jq '.[0].name' 2>/dev/null || echo "unknown")
-  HEAD_SHA=$(gh_api_retry "repos/$repo/commits/HEAD" --jq '.sha' 2>/dev/null || echo "")
+  head_info=$(gh_api_retry "repos/$repo/commits/HEAD" --jq '.sha + " " + (.commit.committer.date // "")' 2>/dev/null || echo "")
+  HEAD_SHA="${head_info%% *}"
+  RELEASE_DATE=""
+  [[ "$head_info" == *" "* ]] && RELEASE_DATE="${head_info#* }"
   AHEAD_COUNT=$(gh_api_retry "repos/$repo/compare/$LATEST_TAG...HEAD" --jq '.ahead_by' 2>/dev/null || echo "0")
 }
 
 # gh_latest_release: Fetches latest release info
 # Usage: gh_latest_release <owner/repo>
-# Sets: LATEST_TAG, RELEASE_BODY
+# Sets: LATEST_TAG, RELEASE_BODY, RELEASE_DATE (upstream publish date)
 gh_latest_release() {
   local repo="$1" json
   json=$(gh_api_retry "repos/$repo/releases/latest" 2>/dev/null || echo '{"tag_name":"unknown","body":""}')
   LATEST_TAG=$(echo "$json" | jq -r '.tag_name')
   RELEASE_BODY=$(echo "$json" | jq -r '.body')
+  RELEASE_DATE=$(echo "$json" | jq -r '.published_at // empty')
 }
 
 # gh_latest_release_with_asset: Fetches the most recent release whose assets
@@ -79,7 +83,7 @@ gh_latest_release() {
 # expected artifact (e.g. android-only releases), so check_update/get_version
 # won't pick a version the Dockerfile can't download.
 # Usage: gh_latest_release_with_asset <owner/repo> <asset-substring>
-# Sets: LATEST_TAG, RELEASE_BODY; returns 1 if no release matches
+# Sets: LATEST_TAG, RELEASE_BODY, RELEASE_DATE; returns 1 if no release matches
 gh_latest_release_with_asset() {
   local repo="$1" substring="$2" page=1 json count tag
   while :; do
@@ -92,6 +96,8 @@ gh_latest_release_with_asset() {
     page=$((page + 1))
   done
   LATEST_TAG="$tag"
+  RELEASE_DATE=$(printf '%s' "$json" | jq -r --arg t "$tag" \
+    '[.[] | select(.tag_name == $t) | .published_at // empty] | .[0] // empty')
   RELEASE_BODY=$(gh_api_retry "repos/$repo/releases/tags/$tag" --jq '.body' 2>/dev/null || echo "")
 }
 
@@ -195,6 +201,15 @@ fetch_to_file() {
   else
     return 1
   fi
+}
+
+# http_last_modified: Prints the Last-Modified date of a URL (empty if unknown).
+# Usage: RELEASE_DATE=$(http_last_modified <url>)
+# For upstreams with no release API: the upload time of the downloadable file
+# is the best available release date. Always returns 0 (safe under set -e).
+http_last_modified() {
+  curl -sIL --connect-timeout 10 --max-time 30 "$1" 2>/dev/null \
+    | tr -d '\r' | awk 'tolower($1)=="last-modified:"{sub(/^[^:]*:[ \t]*/,""); d=$0} END{if(d!="") print d}' || true
 }
 
 # gh_fetch_raw: Fetches a raw file from a GitHub repo using the API
@@ -431,6 +446,15 @@ get_version "$current_version" > /tmp/changelog
 [[ -z "$version" || "$version" == *unknown* ]] && { echo "Failed to parse version (got '${version}')"; exit 1; }
 [ -z "$SOURCE_URL" ] && { echo "Failed to parse source URL"; exit 1; }
 
+# Upstream release date (optional): set by the gh_* helpers or by get_version()
+# itself via the global RELEASE_DATE. Normalized to UTC ISO 8601; anything
+# unparseable is dropped rather than failing the build.
+release_date=""
+if [ -n "${RELEASE_DATE:-}" ]; then
+  release_date=$(date -u -d "$RELEASE_DATE" +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || true)
+fi
+echo "Upstream release date: ${release_date:-unknown}"
+
 pull_package_info > /tmp/version_info
 cat /tmp/changelog >> /tmp/version_info
 
@@ -471,8 +495,16 @@ if [ -n "$GITHUB_ACTIONS" ] && [ "$GITHUB_REF" = "refs/heads/apps" ]; then
   deb_name="$(basename "$deb" | sed -e "s/_amd64/_${distro}_amd64/" -e "s/_all/_${distro}_all/")"
   mv "$deb" "/tmp/$deb_name"
 
-    if [ -s /tmp/changelog ]; then
-      notes_flag="--notes-file /tmp/changelog"
+    # Release notes = changelog + an invisible marker carrying the upstream
+    # release date (read back by deploy-apt.yml for packages.json).
+    : > /tmp/release-notes
+    [ -s /tmp/changelog ] && cat /tmp/changelog > /tmp/release-notes
+    if [ -n "$release_date" ]; then
+      [ -s /tmp/release-notes ] && printf '\n\n' >> /tmp/release-notes
+      printf '<!-- upstream-date: %s -->\n' "$release_date" >> /tmp/release-notes
+    fi
+    if [ -s /tmp/release-notes ]; then
+      notes_flag="--notes-file /tmp/release-notes"
     else
       notes_flag=""
     fi

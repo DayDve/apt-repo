@@ -26,6 +26,8 @@ _bitwarden_cli_latest() {
     '[.[] | select((.tag_name | startswith("cli-v")) and (.prerelease | not) and (.draft | not))][0].tag_name // "unknown"')
   RELEASE_BODY=$(printf '%s' "$json" | jq -r --arg t "$LATEST_TAG" \
     '.[] | select(.tag_name == $t) | .body' | sed -e 's/\r$//' -e '/^<!--.*-->$/d')
+  RELEASE_DATE=$(printf '%s' "$json" | jq -r --arg t "$LATEST_TAG" \
+    '[.[] | select(.tag_name == $t) | .published_at // empty] | .[0] // empty')
 }
 
 check_update() {

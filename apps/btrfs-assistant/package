@@ -20,9 +20,11 @@ check_update() {
 }
 
 get_version() {
-  version=$(fetch_url "https://gitlab.com/api/v4/projects/btrfs-assistant%2Fbtrfs-assistant/repository/tags" 2>/dev/null \
-    | jq -r '.[0].name // empty')
+  local tags
+  tags=$(fetch_url "https://gitlab.com/api/v4/projects/btrfs-assistant%2Fbtrfs-assistant/repository/tags" 2>/dev/null)
+  version=$(printf '%s' "$tags" | jq -r '.[0].name // empty')
   [ -z "$version" ] && return 1
+  RELEASE_DATE=$(printf '%s' "$tags" | jq -r '.[0].commit.created_at // empty')
   fetch_url "https://gitlab.com/btrfs-assistant/btrfs-assistant/-/raw/main/changelog" 2>/dev/null \
     | sed -n "/^${version} /,/^###\|^$/p" | head -n -1 | tail -n +2
 }

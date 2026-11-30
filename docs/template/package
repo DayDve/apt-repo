@@ -14,7 +14,8 @@
 #                      older release needs to remain available (e.g. the last version
 #                      buildable without extra repos).  e.g. PINNED_VERSIONS="2.2"
 #   check_update()  — exit 0 if update available, 1 if up-to-date
-#   get_version()   — sets $version, outputs changelog to stdout
+#   get_version()   — sets $version, outputs changelog to stdout;
+#                     may set $RELEASE_DATE (upstream release date, see below)
 #   FAMILY          — (optional) name of the main package in a multi-package
 #                     family. Helper packages derived from the same upstream
 #                     source set FAMILY="<main>", so all family .debs are sent
@@ -71,11 +72,19 @@
 # You own these functions completely. Fetch version/changelog
 # from wherever you want — GitHub API, web scraping, RSS, etc.
 #
+# Upstream release date (optional, shown on the package page of the site):
+#   get_version() may set the global $RELEASE_DATE to the date the upstream
+#   version was released (anything `date -d` parses). The gh_latest_release*,
+#   and gh_tag_ahead helpers set it for you; for other sources set it yourself,
+#   e.g. from an API field or the download's Last-Modified header:
+#     RELEASE_DATE=$(http_last_modified "https://example.com/app_${version}.deb")
+#   If unset, the site falls back to the date the package was built here.
+#
 # GitHub helpers (require gh CLI + GH_TOKEN):
 #   gh_tag_ahead <owner/repo>
-#     Sets: LATEST_TAG, HEAD_SHA, AHEAD_COUNT
+#     Sets: LATEST_TAG, HEAD_SHA, AHEAD_COUNT, RELEASE_DATE
 #   gh_latest_release <owner/repo>
-#     Sets: LATEST_TAG, RELEASE_BODY
+#     Sets: LATEST_TAG, RELEASE_BODY, RELEASE_DATE
 #   gh_tag_message <owner/repo> <tag>
 #     Outputs annotated tag message (returns 1 if not annotated)
 #   gh_commits_between <owner/repo> <base> <head>
@@ -83,7 +92,8 @@
 #   gh_release_body <owner/repo>
 #     Outputs latest release body
 #   gh_latest_release_with_asset <owner/repo> <asset-substring>
-#     Latest release whose assets contain <substring>; sets LATEST_TAG, RELEASE_BODY
+#     Latest release whose assets contain <substring>; sets LATEST_TAG, RELEASE_BODY,
+#     RELEASE_DATE
 #     (use when upstream sometimes ships releases without the .deb, e.g. localsend)
 #
 # Universal helpers:
@@ -92,6 +102,8 @@
 #   fetch_to_file <url> <dest> [curl_args...]
 #     Binary-safe download to <dest>, direct → proxy fallback.
 #     Use for tarballs/binaries; fetch_url is for text/JSON only.
+#   http_last_modified <url>
+#     Prints the URL's Last-Modified header (empty if none) — for RELEASE_DATE.
 # ============================================================
 
 SOURCE_URL="https://example.com/OWNER/REPO"
@@ -159,6 +171,7 @@ LICENSE="MIT"
 #   local current="${1:-}" url
 #   url=$(curl -s https://example.com/download/ | grep -oP 'pattern' | head -1)
 #   version=$(grep -oP '\d[\d.]*' <<<"$url")
+#   RELEASE_DATE=$(http_last_modified "$url")
 #   curl -s https://example.com/changelog | sed -n "/$version/,/^[0-9]/p"
 # }
 #

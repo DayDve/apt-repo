@@ -27,5 +27,7 @@ get_version() {
   build_num=$(gh_fetch_raw DayDve/wps-office-langpack-ru version.txt | tr -d '[:space:]')
   [ -z "$build_num" ] && return 1
   version="12.3.1.0.${build_num}"
+  RELEASE_DATE=$(gh_api_retry "repos/DayDve/wps-office-langpack-ru/commits?path=version.txt&per_page=1" \
+    --jq '.[0].commit.committer.date // empty' 2>/dev/null || true)
   gh_fetch_raw DayDve/wps-office-langpack-ru CHANGELOG.md | sed -n "/\[${version//./\.}/,/^## \[/p" | head -n -1 | tail -n +2
 }

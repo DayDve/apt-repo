@@ -53,6 +53,7 @@ get_version() {
   fi
 
   version="${tag#v}-${ahead}-g${dev_sha:0:7}"
+  [ -n "$dev_sha" ] && RELEASE_DATE=$(gh api "repos/AyuGram/AyuGramDesktop/commits/$dev_sha" --jq '.commit.committer.date' 2>/dev/null || true)
 
   gh_release_body AyuGram/AyuGramDesktop
 

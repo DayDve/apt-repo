@@ -15,6 +15,7 @@ APPSTREAM_CATEGORIES="Education;Languages"
 latest_stable() {
   LATEST_TAG=$(gh_api_retry repos/ankitects/anki/releases/latest --jq '.tag_name' 2>/dev/null)
   RELEASE_BODY=$(gh_api_retry repos/ankitects/anki/releases/latest --jq '.body' 2>/dev/null || true)
+  RELEASE_DATE=$(gh_api_retry repos/ankitects/anki/releases/latest --jq '.published_at // empty' 2>/dev/null || true)
 }
 
 check_update() {

@@ -153,7 +153,8 @@ def member_data(app):
         # whatever the deb itself declares as its Package field.
         "name": read_var(app, "APP_NAME") or app,
         "pkg": deb_package_name(debs[0]) or app,
-        "body": html.escape(r.stdout).strip(),
+        # Drop the invisible upstream-date marker build.sh appends to the notes.
+        "body": html.escape(re.sub(r"<!-- upstream-date: \S+ -->", "", r.stdout)).strip(),
         "desc": read_var(app, "DESCRIPTION") or "",
         "src": src, "cl": cl, "deb": debs[0],
         "link": changelog_link(src, cl, tag["tagName"]),

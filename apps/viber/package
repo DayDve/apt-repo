@@ -28,5 +28,6 @@ get_version() {
   url=$(_viber_download_url) || { echo "Failed to get download URL"; return 1; }
   version=$(curl -fsSL -o /tmp/viber.deb "$url" && \
     dpkg-deb -f /tmp/viber.deb Version && rm -f /tmp/viber.deb)
+  RELEASE_DATE=$(http_last_modified "$url")
   echo "Viber for Linux $version"
 }

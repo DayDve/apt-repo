@@ -42,6 +42,7 @@ check_update() {
 
 get_version() {
   version=$(_tmog_version) || { echo "Failed to parse version"; return 1; }
+  RELEASE_DATE=$(http_last_modified "https://tmog.org$(_tmog_deb_url)")
   local rn
   rn=$(fetch_url "https://www.tmog.org/release-notes.html" 2>/dev/null || true)
   if [ -n "$rn" ]; then
