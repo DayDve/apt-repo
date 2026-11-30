@@ -3,6 +3,8 @@
   "description": "Spaced repetition flashcard program",
   "source": "https://github.com/ankitects/anki",
   "version": "26.09.4",
+  "updated": "2026-11-04T14:20:13Z",
+  "added": "2026-09-04T17:19:44Z",
   "longDescription": "Anki is a spaced repetition system (SRS) that makes remembering things easy by scheduling reviews of study material at optimal intervals. It uses smart scheduling to show you exactly the cards you are struggling with, so you spend your time efficiently instead of re-studying what you already know. You can create your own decks and cards for anything you want to learn, or download shared decks covering languages, medicine, law, math, and more. This package bundles Anki's official Linux build with its built-in Python and Qt runtime, so it works out of the box on Ubuntu and Debian.",
   "icon": "/icons/anki.png",
   "screenshots": [
@@ -20,6 +22,8 @@
   "description": "Telegram client with enhanced features",
   "source": "https://github.com/AyuGram/AyuGramDesktop",
   "version": "7.2.9-2-g0f2a31b",
+  "updated": "2026-10-20T19:08:03Z",
+  "added": "2026-07-15T11:07:02Z",
   "longDescription": "AyuGram is a modified Telegram Desktop client that adds advanced privacy controls and expanded messaging features to the standard Telegram interface. It includes a flexible ghost mode to hide your online status and read receipts, as well as anti-recall functionality that saves deleted and edited message history locally. Additionally, it offers font and theme customization, built-in message translation, streamer mode, and local Telegram Premium options.",
   "icon": "/icons/ayugram.png",
   "screenshots": [
@@ -38,6 +42,8 @@
   "description": "btrfs deduplication daemon",
   "source": "https://github.com/Zygo/bees",
   "version": "0.11-50-g2d53565",
+  "updated": "2026-05-03T22:18:18Z",
+  "added": "2026-07-15T11:07:02Z",
   "longDescription": "Bees is a background deduplication daemon for Btrfs filesystems that continuously scans for and consolidates duplicate data blocks to recover disk space. It operates on live filesystems and automatically self-throttles, working seamlessly alongside Btrfs snapshots, reflinks, and transparent compression. Designed for high efficiency, it uses a fixed-size persistent hash table that requires as little as 1 GB of RAM per 10 TB of unique data.",
   "categories": [
     "System",
@@ -49,6 +55,8 @@
   "description": "Open source password manager (desktop app)",
   "source": "https://github.com/bitwarden/clients",
   "version": "2026.11.0",
+  "updated": "2026-11-19T20:49:07Z",
+  "added": "2026-11-06T12:02:22Z",
   "icon": "/icons/bitwarden.png",
   "screenshots": [
     "/screenshots/bitwarden/0.png",
@@ -67,6 +75,8 @@
   "description": "Open source password manager (command-line client)",
   "source": "https://github.com/bitwarden/clients",
   "version": "2026.11.1",
+  "updated": "2026-11-24T18:06:24Z",
+  "added": "2026-11-11T09:01:22Z",
   "group": "bitwarden",
   "categories": [
     "Utility",
@@ -79,6 +89,8 @@
   "description": "GUI management tool for Btrfs filesystem",
   "source": "https://gitlab.com/btrfs-assistant/btrfs-assistant",
   "version": "3.1.0",
+  "updated": "2026-11-26T19:37:33Z",
+  "added": "2026-07-21T16:03:54Z",
   "longDescription": "Btrfs Assistant provides a graphical interface for managing Btrfs subvolumes, filesystem settings, and maintenance routines. It integrates directly with Snapper to let you browse, create, and restore system snapshots directly from the GUI. You can also use it to monitor subvolume space usage and schedule or manually run routine operations like scrubs, balances, and defragmentation.",
   "icon": "/icons/btrfs-assistant.png",
   "screenshots": [
@@ -96,6 +108,8 @@
   "description": "Advanced clipboard manager with editing and scripting",
   "source": "https://github.com/hluk/CopyQ",
   "version": "17.0.0",
+  "updated": "2026-10-06T16:46:23Z",
+  "added": "2026-09-04T23:17:59Z",
   "longDescription": "CopyQ is an advanced clipboard manager with editing and scripting features. It monitors the system clipboard, stores the history of copied items in customizable tabs, and makes it easy to search, edit, tag, pin, and re-paste items. Extensive scripting and plugin support lets you automate clipboard workflows, encrypt sensitive items, and synchronize the clipboard between multiple devices.",
   "icon": "/icons/copyq.png",
   "screenshots": [
@@ -118,6 +132,8 @@
   "description": "Advanced clipboard manager with editing and scripting — extra plugins",
   "source": "https://github.com/hluk/CopyQ",
   "version": "17.0.0",
+  "updated": "2026-10-06T16:46:23Z",
+  "added": "2026-09-04T23:17:59Z",
   "longDescription": "Dynamically loaded plugins for CopyQ, the advanced clipboard manager. Adds support for text and rich-text items, image thumbnails, notes, pinned and tagged items, encrypted items, vim-like editing, and clipboard synchronization. Installed automatically through the copyq package recommendation.",
   "group": "copyq"
 }
@@ -126,6 +142,8 @@
   "description": "Hide non-Latin/Cyrillic Noto fonts from font selection dialogs on Ubuntu/Debian",
   "source": "https://github.com/DayDve/fonts-noto-lite",
   "version": "1.1.0",
+  "updated": "2026-08-05T08:14:06Z",
+  "added": "2026-07-27T13:49:18Z",
   "longDescription": "fonts-noto-lite declutters font selection menus in Ubuntu and Debian by hiding non-Latin and non-Cyrillic Noto font families from desktop applications. It uses dpkg-divert and system fontconfig rules to disable dozens of script-specific families—such as Arabic, Thai, Devanagari, and CJK—while keeping standard Noto Sans, Serif, Mono, and Color Emoji available. Installing this package also replaces fonts-noto-extra, freeing around 334 MB of disk space without breaking base package dependencies.",
   "categories": [
     "Fonts"
@@ -136,6 +154,8 @@
   "description": "Official GitLab command-line tool",
   "source": "https://gitlab.com/gitlab-org/cli",
   "version": "1.133.0",
+  "updated": "2026-11-25T10:20:31Z",
+  "added": "2026-08-16T18:16:35Z",
   "longDescription": "`glab` is a command-line tool that lets you manage GitLab repositories, issues, merge requests, and CI/CD pipelines directly from your terminal. You can create and review merge requests, check build pipeline statuses, manage project issues, and publish releases without opening a web browser. It works with both GitLab.com and self-hosted GitLab instances.",
   "icon": "/icons/glab.png",
   "categories": [
@@ -148,6 +168,8 @@
   "description": "GRUB menu entries for btrfs snapshots",
   "source": "https://github.com/Antynea/grub-btrfs",
   "version": "4.14-39-g38cd2fa",
+  "updated": "2026-08-24T12:56:33Z",
+  "added": "2026-07-15T11:07:02Z",
   "longDescription": "grub-btrfs automatically integrates your Btrfs system snapshots into the GRUB bootloader menu, allowing you to boot directly into previous system states during startup. It automatically detects kernels, initramfs images, and snapshot metadata generated manually or by tools like Snapper, Timeshift, and Yabsnap. Additionally, it includes a background service that automatically updates your GRUB configuration whenever snapshots are created or deleted.",
   "categories": [
     "System",
@@ -159,6 +181,8 @@
   "description": "A command-line interface for Hetzner Cloud",
   "source": "https://github.com/hetznercloud/cli",
   "version": "1.71.0",
+  "updated": "2026-11-26T15:56:41Z",
+  "added": "2026-09-09T17:12:30Z",
   "categories": [
     "Network",
     "System",
@@ -170,6 +194,8 @@
   "description": "Key remapping daemon",
   "source": "https://github.com/rvaiya/keyd",
   "version": "2.6.0-2-gf564288",
+  "updated": "2026-06-01T06:46:31Z",
+  "added": "2026-07-15T11:07:02Z",
   "longDescription": "`keyd` is a system-wide key remapping daemon for Linux that intercepts low-level inputs using evdev and uinput to remap keys across your entire system. It supports advanced features typically found in custom keyboard firmware, such as tap/hold key overloading, custom layers, hybrid modifiers, and device-specific configurations. Because it operates at the kernel level, your custom keybindings work consistently across X11, Wayland, and virtual consoles without depending on a specific desktop environment.",
   "categories": [
     "System",
@@ -181,6 +207,8 @@
   "description": "Virtual folder protocol (stash:/) for Dolphin on KDE Plasma 6",
   "source": "https://github.com/DayDve/kio-stash",
   "version": "1.0.0+daydve6",
+  "updated": "2026-10-31T11:08:32Z",
+  "added": "2026-08-15T22:10:36Z",
   "longDescription": "kio-stash adds a virtual temporary folder (`stash:/`) to KDE file managers like Dolphin, allowing you to stage files and folders from different locations into a single view. Instead of creating physical temporary folders or relying on fragile multi-file selections, you can drag and drop items into the stash to organize a batch job. Once gathered, you can easily copy or move the entire staged collection to its final destination in one operation.",
   "categories": [
     "System",
@@ -193,6 +221,8 @@
   "description": "Cross-platform file sharing over local network",
   "source": "https://github.com/localsend/localsend",
   "version": "1.19.0",
+  "updated": "2026-11-24T15:18:46Z",
+  "added": "2026-07-16T16:00:33Z",
   "longDescription": "LocalSend transfers files and text messages directly between devices on your local network without requiring an internet connection or third-party servers. It automatically detects nearby devices running the app, allowing you to quickly share documents, media, and clipboard content across Linux, Android, iOS, Windows, and macOS. Because all traffic stays within your local Wi-Fi or Ethernet connection, transfers are fast, private, and use zero internet bandwidth.",
   "icon": "/icons/localsend.png",
   "screenshots": [
@@ -209,6 +239,8 @@
   "description": "Fix text typed in the wrong keyboard layout on KDE Plasma 6 (Wayland)",
   "source": "https://github.com/DayDve/ntrcn",
   "version": "0.1.0",
+  "updated": "2026-11-04T18:51:25Z",
+  "added": "2026-10-23T07:25:46Z",
   "icon": "/icons/ntrcn.png",
   "screenshots": [
     "/screenshots/ntrcn/0.png",
@@ -225,6 +257,8 @@
   "description": "Private and flexible note-taking app for Markdown knowledge bases",
   "source": "https://obsidian.md",
   "version": "1.15.1",
+  "updated": "2026-11-12T15:43:18Z",
+  "added": "2026-11-19T20:56:04Z",
   "longDescription": "Obsidian is a private and flexible note-taking app that stores your knowledge base as plain Markdown files in a local folder you fully control. Notes can be connected with wiki-style links, and the backlinks panel and interactive graph view reveal the relationships between your ideas. Canvas, Bases, daily notes, templates, and thousands of community plugins and themes let you shape it into a journal, a wiki, a task manager, or a research tool. This package is the official Linux build from the Obsidian developers.",
   "icon": "/icons/obsidian.png",
   "screenshots": [
@@ -245,6 +279,8 @@
   "description": "rsync for cloud storage",
   "source": "https://github.com/rclone/rclone",
   "version": "1.76.0",
+  "updated": "2026-11-06T16:29:59Z",
+  "added": "2026-07-15T11:07:02Z",
   "longDescription": "Rclone is a command-line utility that synchronizes, transfers, and manages files between your local system and cloud storage services. Acting like rsync for the cloud, it supports dozens of storage backends including Amazon S3, Backblaze B2, Box, Google Drive, and S3-compatible providers. It is ideal for scripting automated offsite backups, migrating data between different cloud hosts, or mounting remote storage directly onto your local file system.",
   "icon": "/icons/rclone.png",
   "categories": [
@@ -257,6 +293,8 @@
   "description": "One application for every remote connection you'll ever open",
   "source": "https://devolutions.net/remote-desktop-manager/",
   "version": "2026.3.3.2",
+  "updated": "2026-11-19T16:36:38Z",
+  "added": "2026-07-15T15:40:53Z",
   "longDescription": "Remote Desktop Manager centralizes remote connection protocols into a single interface, allowing you to launch and manage SSH, RDP, VNC, and VPN sessions from one Linux application. It features built-in credential management, session grouping, and secure password vault integration to eliminate the need for multiple separate connection clients. It is built for system administrators and power users who need to maintain organized, secure access to large fleets of servers and network infrastructure.",
   "icon": "/icons/remotedesktopmanager.png",
   "screenshots": [
@@ -275,6 +313,8 @@
   "description": "Fast open-source remote desktop",
   "source": "https://github.com/rustdesk/rustdesk",
   "version": "1.5.3",
+  "updated": "2026-11-09T09:43:52Z",
+  "added": "2026-07-16T15:55:57Z",
   "longDescription": "RustDesk is an open-source remote desktop client that lets you remotely control a computer, share screen sessions, and transfer files. It works out of the box using default connection servers, but also allows you to set up your own self-hosted relay server for full control over your privacy and traffic. Featuring a multi-language graphical interface, it is a practical tool for remote system administration and desktop technical support.",
   "icon": "/icons/rustdesk.png",
   "screenshots": [
@@ -291,6 +331,8 @@
   "description": "Mirror and control Android devices via USB/TCP",
   "source": "https://github.com/Genymobile/scrcpy",
   "version": "5.0.1",
+  "updated": "2026-10-08T06:44:27Z",
+  "added": "2026-07-16T13:40:59Z",
   "longDescription": "scrcpy mirrors your Android device's screen and audio to your desktop over USB or Wi-Fi, allowing you to fully control your phone using your computer's keyboard and mouse. It requires no root access or installed mobile apps, delivering low-latency performance with support for frame rates up to 120 FPS. Key features include screen recording, seamless two-way copy-pasting, mirroring while the phone screen remains off, and using your device's camera as a Linux webcam via V4L2.",
   "icon": "/icons/scrcpy.png",
   "screenshots": [
@@ -306,6 +348,8 @@
   "description": "Native Qt 6 system monitor and task manager by the author of the original Windows Task Manager",
   "source": "https://tmog.org",
   "version": "1.1.1",
+  "updated": "2026-10-28T19:52:26Z",
+  "added": "2026-09-14T17:30:50Z",
   "icon": "/icons/tmog.png",
   "screenshots": [
     "/screenshots/tmog/0.webp",
@@ -324,6 +368,8 @@
   "description": "Free and secure calls and messages to anyone, anywhere",
   "source": "https://www.viber.com",
   "version": "29.4.0.7",
+  "updated": "2026-11-05T11:03:46Z",
+  "added": "2026-07-16T15:15:19Z",
   "longDescription": "Viber is a messaging and VoIP client that lets you make voice and video calls, send text messages, and share files with other users. The desktop application syncs with your mobile account using your phone number, allowing you to seamlessly transfer active calls between devices and manage message histories from your Linux PC. Key features include end-to-end encrypted chats, group video conferencing, screen sharing, and calling non-Viber phone numbers via Viber Out.",
   "icon": "/icons/viber.png",
   "screenshots": [
@@ -340,6 +386,8 @@
   "description": "Wine prefix manager with a modern GUI",
   "source": "https://github.com/winegui/WineGUI",
   "version": "4.5.2",
+  "updated": "2026-11-05T19:06:29Z",
+  "added": "2026-07-17T08:31:38Z",
   "longDescription": "WineGUI provides a clean GTK graphical interface for managing Wine prefixes and launching Windows applications on Linux. It simplifies creating, configuring, and organizing isolated Wine environments so you don't have to manage them through the terminal. Note that it requires Wine v9 or higher to be installed on your host system.",
   "icon": "/icons/winegui.png",
   "screenshots": [
@@ -356,6 +404,8 @@
   "description": "Wayland native VNC client",
   "source": "https://github.com/any1/wlvncc",
   "version": "0.1.0-150-gcc0abf8-1",
+  "updated": "2026-04-29T08:27:19Z",
+  "added": "2026-07-15T18:00:46Z",
   "longDescription": "`wlvncc` allows you to connect to and control remote VNC servers natively within a Wayland desktop environment without relying on XWayland. Built using `pixman` and `libxkbcommon`, it provides a lightweight remote desktop viewing experience with proper input handling. It is a minimalist command-line client ideal for users who want a simple, native tool to access remote machines on Wayland compositors.",
   "categories": [
     "Network",
@@ -367,6 +417,8 @@
   "description": "WPS Office repack with patches",
   "source": "https://github.com/Rongronggg9/wps-office-repack",
   "version": "12.1.2.29183.repack",
+  "updated": "2026-10-13T03:07:38Z",
+  "added": "2026-07-15T11:07:02Z",
   "longDescription": "A comprehensive office suite compatible with Microsoft Word, Excel, and PowerPoint formats. This is a community patched repack with fixes and improvements over the stock package, including removed telemetry and better Linux desktop integration. Includes Writer, Presentation, and Spreadsheets.",
   "icon": "/icons/wps-office.png",
   "screenshots": [
@@ -385,6 +437,8 @@
   "description": "Russian language pack for WPS Office",
   "source": "https://github.com/DayDve/wps-office-langpack-ru",
   "version": "12.3.1.0.4217",
+  "updated": "2026-11-23T13:59:27Z",
+  "added": "2026-07-20T16:21:15Z",
   "longDescription": "Russian language pack for WPS Office. Adds Russian UI translations and spell-check dictionaries to the WPS Office suite components.",
   "icon": "/icons/wps-office-langpack-ru.png",
   "screenshots": [
