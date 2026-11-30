@@ -1129,22 +1129,6 @@ Name: wps-office
 Relocations: /opt/kingsoft
 
 Package: wps-office-langpack-ru
-Version: 12.3.1.0.4058-1
-Architecture: all
-Maintainer: DayDve <daydve@smbit.pro>
-Depends: wps-office (>= 12)
-Recommends: ttf-mscorefonts-installer
-Replaces: wps-office
-Filename: pool/noble/main/wps-office-langpack-ru_12.3.1.0.4058-1_noble_amd64.deb
-Size: 3462684
-MD5sum: 8a7fccf5bbf54fa2ad66357cc528ac8d
-SHA1: fea3241eeb5a00cc59edc6cd5ba1444032b0ebc5
-SHA256: cb6e9224abe17dc6dd2e6faa54df583cab232b9caaee881c7fa4bb672dac26e8
-Section: localization
-Priority: optional
-Description: Russian language pack, plugins and font metric fixes for WPS Office 12
-
-Package: wps-office-langpack-ru
 Version: 12.3.1.0.4126-1
 Architecture: all
 Maintainer: DayDve <daydve@smbit.pro>
@@ -1172,6 +1156,22 @@ Size: 3455110
 MD5sum: fb5db26226273167c9d8e3c625b1926f
 SHA1: 13638bdef42e9e1a53cb7ce42f75aa9d4753248e
 SHA256: b4fc44c53d4de20caa88eb62be8dfde1ceb1d568e64291da96429b240d157ae5
+Section: localization
+Priority: optional
+Description: Russian language pack, plugins and font metric fixes for WPS Office 12
+
+Package: wps-office-langpack-ru
+Version: 12.3.1.0.4308-1
+Architecture: all
+Maintainer: DayDve <daydve@smbit.pro>
+Depends: wps-office (>= 12)
+Recommends: ttf-mscorefonts-installer
+Replaces: wps-office
+Filename: pool/noble/main/wps-office-langpack-ru_12.3.1.0.4308-1_noble_amd64.deb
+Size: 3462260
+MD5sum: c8b64ff2d13d650a8e0fe5169e972406
+SHA1: ec276d09ea004e03a0afa7c7ce9969513bbffcf8
+SHA256: c7d7a268453d8a50d6115b1a5e66e07a2c64621cd949dddcf54e798b693dde75
 Section: localization
 Priority: optional
 Description: Russian language pack, plugins and font metric fixes for WPS Office 12
