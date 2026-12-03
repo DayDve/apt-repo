@@ -1,23 +1,4 @@
 Package: anki
-Version: 26.09.2
-Architecture: amd64
-Maintainer: DayDve <DayDve@users.noreply.github.com>
-Depends: libxcb-xinerama0, libxcb-cursor0, libnss3, libxcb-icccm4, libxcb-keysyms1, libxcb-image0, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-xkb1, libxcomposite1, libxcursor1, libxi6, libxkbcommon0, libxkbcommon-x11-0, libxrandr2, libxrender1, libxtst6, libdbus-1-3, libfontconfig1, libfreetype6, libgl1
-Filename: pool/noble/main/anki_26.09.2_noble_amd64.deb
-Size: 200383230
-MD5sum: 94035efa2871dbda56d87d993eecd3c5
-SHA1: 98bff7434d3c895c931555057883f7cf05d81bb5
-SHA256: bcec541c024c731fb6f8c09028f48f31bcd1031a1950dbe13c663169fd7031cd
-Section: education
-Priority: optional
-Description: Spaced repetition flashcard program
- Anki is a program which makes remembering things easy. It is a free,
- open-source program which intelligent flash cards make remembering things
- easier. Anki is a spaced repetition system (SRS), which allows you to
- control your learning. It is smart about scheduling, so you can spend
- your time working on exactly the cards you are struggling with.
-
-Package: anki
 Version: 26.09.3
 Architecture: amd64
 Maintainer: DayDve <DayDve@users.noreply.github.com>
@@ -46,6 +27,25 @@ Size: 200735918
 MD5sum: 5db068a43739496e3a3ed1b95e85af3c
 SHA1: 60d5e4363b7b1b0c6efa0159a8e53ea04dca78d0
 SHA256: 1e5086543af9a4c6108143d3f3a74b9d3619bb7d3b2a71fec0972b929bae88bd
+Section: education
+Priority: optional
+Description: Spaced repetition flashcard program
+ Anki is a program which makes remembering things easy. It is a free,
+ open-source program which intelligent flash cards make remembering things
+ easier. Anki is a spaced repetition system (SRS), which allows you to
+ control your learning. It is smart about scheduling, so you can spend
+ your time working on exactly the cards you are struggling with.
+
+Package: anki
+Version: 26.09.5
+Architecture: amd64
+Maintainer: DayDve <DayDve@users.noreply.github.com>
+Depends: libxcb-xinerama0, libxcb-cursor0, libnss3, libxcb-icccm4, libxcb-keysyms1, libxcb-image0, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-xkb1, libxcomposite1, libxcursor1, libxi6, libxkbcommon0, libxkbcommon-x11-0, libxrandr2, libxrender1, libxtst6, libdbus-1-3, libfontconfig1, libfreetype6, libgl1
+Filename: pool/noble/main/anki_26.09.5_noble_amd64.deb
+Size: 200761530
+MD5sum: 1618c3146b3ad85109c0f1058f927b75
+SHA1: 91319f48c14cc1236dfc03c99d47f805475bfea7
+SHA256: ca1ecb519fc1d375c350499b40f1b75fe60c5573af285afbe7b1aa5d4d661523
 Section: education
 Priority: optional
 Description: Spaced repetition flashcard program
@@ -423,21 +423,6 @@ Description: Hides non-Latin/Cyrillic Noto fonts from font selection dialogs
  removed automatically via Conflicts.
 
 Package: glab
-Version: 1.132.0
-Architecture: amd64
-Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
-Installed-Size: 54444
-Depends: git
-Filename: pool/noble/main/glab_1.132.0_linux_noble_amd64.deb
-Size: 20033700
-MD5sum: 2d31149688d7b3f30842a6120d533a16
-SHA1: 31f8c856b845255fa60a73b1cf025a38c944b9cd
-SHA256: 5a1c91b787598e9892bffca070188164d7bb1d23b8be60a9f8bc2a17b446b54d
-Priority: optional
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-
-Package: glab
 Version: 1.133.0
 Architecture: amd64
 Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
@@ -467,6 +452,21 @@ Priority: optional
 Homepage: https://gitlab.com/gitlab-org/cli
 Description: An open source GitLab CLI tool
 
+Package: glab
+Version: 1.135.0
+Architecture: amd64
+Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
+Installed-Size: 56360
+Depends: git
+Filename: pool/noble/main/glab_1.135.0_linux_noble_amd64.deb
+Size: 20765798
+MD5sum: c8e70ce803275457eea5ecda62893891
+SHA1: aa8173099082470c8745209a83df0e41a35d29c1
+SHA256: e2eba0ce951b1cdf96b7f7b5a81a6048df38f7ee9b62013c771cfbf9c8302a05
+Priority: optional
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+
 Package: grub-btrfs
 Version: 4.14
 Architecture: amd64
@@ -479,21 +479,6 @@ MD5sum: 98121048fd1bbefb61cafe04fcdbeb43
 SHA1: 058a32857f674c2f11e3e14cce25f0ea5c4ef119
 SHA256: 26904b1e2a2b800c75bb32c5764bd1108f63a4d4c8e9564928c07e979cf1ad91
 Description: Grub btrfs snapshot boot manager.
-
-Package: hcloud-cli
-Version: 1.70.1
-Architecture: amd64
-Maintainer: Hetzner Cloud GmbH <support-cloud@hetzner.com>
-Installed-Size: 19213
-Provides: hcloud
-Filename: pool/noble/main/hcloud-cli_1.70.1_noble_amd64.deb
-Size: 6931558
-MD5sum: 51af8bebc0e9a421b67b37a963c5f154
-SHA1: c900046fc691af2ff592a594eb9e6ea675cff015
-SHA256: 1b795e1f7b92d484e7a39ff120cb75689f3ceceb3685cf5288984f906b31f25e
-Priority: optional
-Homepage: https://github.com/hetznercloud/cli
-Description: A command-line interface for Hetzner Cloud
 
 Package: hcloud-cli
 Version: 1.70.2
@@ -521,6 +506,21 @@ Size: 7402246
 MD5sum: e93d5bb328668892bc1c5b26dc2802a1
 SHA1: 9fec258ae852deacdd7bf320faf57fcfe6c898e9
 SHA256: add979b559f158916077ca669a977b2a9d1b58b715aa43cd8d6bb2f27c19a04f
+Priority: optional
+Homepage: https://github.com/hetznercloud/cli
+Description: A command-line interface for Hetzner Cloud
+
+Package: hcloud-cli
+Version: 1.72.1
+Architecture: amd64
+Maintainer: Hetzner Cloud GmbH <support-cloud@hetzner.com>
+Installed-Size: 20390
+Provides: hcloud
+Filename: pool/noble/main/hcloud-cli_1.72.1_noble_amd64.deb
+Size: 7482974
+MD5sum: 52a7237393ef07c1282c958db6705298
+SHA1: 8519ecd63e90858a302012d7610367161fd84bf1
+SHA256: 8f48f608ffe49f99348206437def87f4714ad3fb4214d26208e9b5361b38b799
 Priority: optional
 Homepage: https://github.com/hetznercloud/cli
 Description: A command-line interface for Hetzner Cloud
@@ -745,25 +745,6 @@ Description: Rclone - "rsync for cloud storage"
  of other useful things.
 
 Package: remotedesktopmanager
-Version: 2026.3.1.2
-Architecture: amd64
-Maintainer: Devolutions
-Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, xwayland
-Recommends: gnome-keyring, fuse3, libfido2-1
-Suggests: libappindicator3-1, xdotool, lsof, libopenal1
-Conflicts: remotedesktopmanager-em
-Replaces: remotedesktopmanager-em
-Filename: pool/noble/main/remotedesktopmanager_2026.3.1.2_noble_amd64.deb
-Size: 286576092
-MD5sum: 52257a6e8f16ff2f2615a5da12dffd46
-SHA1: bf5500c691fa41b02d57fe6f209feb4a295c8ba6
-SHA256: 9c8022cdcd5074698430a1a55e4d3ccf3a97fafb92e0a0d2b6b296303929b507
-Section: utils
-Homepage: https://devolutions.net/remote-desktop-manager/
-Description: Centralize, Manage and Secure Remote Connections
- Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
-
-Package: remotedesktopmanager
 Version: 2026.3.2.1
 Architecture: amd64
 Maintainer: Devolutions
@@ -796,6 +777,25 @@ Size: 300514876
 MD5sum: 51213c0769a6dcf495a08bd71cb95c21
 SHA1: 4c0cfc95c113a26f4462f326e8a77ad5303ad073
 SHA256: 787926518cac0eeab83eedec6d173ed0790d6e3dbebc42e8d9bda28acf251ad5
+Section: utils
+Homepage: https://devolutions.net/remote-desktop-manager/
+Description: Centralize, Manage and Secure Remote Connections
+ Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
+
+Package: remotedesktopmanager
+Version: 2026.3.3.3
+Architecture: amd64
+Maintainer: Devolutions
+Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, xwayland
+Recommends: gnome-keyring, fuse3, libfido2-1
+Suggests: libappindicator3-1, xdotool, lsof, libopenal1
+Conflicts: remotedesktopmanager-em
+Replaces: remotedesktopmanager-em
+Filename: pool/noble/main/remotedesktopmanager_2026.3.3.3_noble_amd64.deb
+Size: 300466248
+MD5sum: 4c6318faab5c39b45d4f6c83e7cf61ef
+SHA1: 8d52d88f3c081c3cb5981a503e3cb4f9831c6bbb
+SHA256: 3442844fc99e0d853b5044918f8bc7896ca6e0712ea748631f45af34c5e8ef64
 Section: utils
 Homepage: https://devolutions.net/remote-desktop-manager/
 Description: Centralize, Manage and Secure Remote Connections
