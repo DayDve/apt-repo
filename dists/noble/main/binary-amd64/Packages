@@ -159,23 +159,6 @@ License: GPL-3.0
 Vendor: Bitwarden Inc. <hello@bitwarden.com>
 
 Package: bitwarden-cli
-Version: 2026.10.1
-Architecture: amd64
-Maintainer: DayDve <DayDve@users.noreply.github.com>
-Depends: libc6, libstdc++6, libgcc-s1
-Filename: pool/noble/main/bitwarden-cli_2026.10.1_noble_amd64.deb
-Size: 31945896
-MD5sum: f57f1660bd914eeb61b5413f922a8b25
-SHA1: 7b74b3e29595f7cc898b9537ae607e2902d97d46
-SHA256: d3f9a1e7fc88562c495a5a9f45123edf276ca824f4f229f7f1fa7a63b947395d
-Section: utils
-Priority: optional
-Homepage: https://bitwarden.com
-Description: Bitwarden password manager command-line client
- The Bitwarden CLI (bw) provides full access to a Bitwarden vault
- from the terminal. Open source (OSS) build.
-
-Package: bitwarden-cli
 Version: 2026.11.0
 Architecture: amd64
 Maintainer: DayDve <DayDve@users.noreply.github.com>
@@ -202,6 +185,23 @@ Size: 34807506
 MD5sum: 7a5e4d9d423d56dad0261dc0f1bc8b51
 SHA1: 8e76c8381c3c4c4453845bdc15fdc957cbe3c40c
 SHA256: f7145f3aa7ab1d5178a4f81d8fb95d5cd24250a9e0f0bdbe382846f9403e7a5c
+Section: utils
+Priority: optional
+Homepage: https://bitwarden.com
+Description: Bitwarden password manager command-line client
+ The Bitwarden CLI (bw) provides full access to a Bitwarden vault
+ from the terminal. Open source (OSS) build.
+
+Package: bitwarden-cli
+Version: 2026.11.2
+Architecture: amd64
+Maintainer: DayDve <DayDve@users.noreply.github.com>
+Depends: libc6, libstdc++6, libgcc-s1
+Filename: pool/noble/main/bitwarden-cli_2026.11.2_noble_amd64.deb
+Size: 34932764
+MD5sum: d2e5b081464ad08462cdfa53056facb5
+SHA1: 85dd25faf5063941289b6c82a2fbeaeccf413e1e
+SHA256: 6edc6372d73cbb7ff89afe8a6f5c2331e78cbb66c925f1a842b681c04ace1d97
 Section: utils
 Priority: optional
 Homepage: https://bitwarden.com
