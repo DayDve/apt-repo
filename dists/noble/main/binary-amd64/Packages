@@ -158,6 +158,26 @@ Description: A secure and free password manager for all of your devices.
 License: GPL-3.0
 Vendor: Bitwarden Inc. <hello@bitwarden.com>
 
+Package: bitwarden
+Version: 2026.11.1
+Architecture: amd64
+Maintainer: Bitwarden Inc. <hello@bitwarden.com>
+Installed-Size: 400224
+Depends: libnotify4, libxtst6, libnss3, libxss1
+Recommends: libappindicator3-1
+Filename: pool/noble/main/bitwarden_2026.11.1_noble_amd64.deb
+Size: 130167776
+MD5sum: 114f8b9485b27d4c8400392792953270
+SHA1: d30141103f367c8a15c0d6febb3bd13489c61550
+SHA256: 88702df2638fd9f2c63790f54a257cec3e28ce12896f3803a4321837fb1a024e
+Section: default
+Priority: optional
+Homepage: https://bitwarden.com
+Description: A secure and free password manager for all of your devices.
+  A secure and free password manager for all of your devices.
+License: GPL-3.0
+Vendor: Bitwarden Inc. <hello@bitwarden.com>
+
 Package: bitwarden-cli
 Version: 2026.11.0
 Architecture: amd64
@@ -745,25 +765,6 @@ Description: Rclone - "rsync for cloud storage"
  of other useful things.
 
 Package: remotedesktopmanager
-Version: 2026.3.3.2
-Architecture: amd64
-Maintainer: Devolutions
-Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, xwayland
-Recommends: gnome-keyring, fuse3, libfido2-1
-Suggests: libappindicator3-1, xdotool, lsof, libopenal1
-Conflicts: remotedesktopmanager-em
-Replaces: remotedesktopmanager-em
-Filename: pool/noble/main/remotedesktopmanager_2026.3.3.2_noble_amd64.deb
-Size: 300514876
-MD5sum: 51213c0769a6dcf495a08bd71cb95c21
-SHA1: 4c0cfc95c113a26f4462f326e8a77ad5303ad073
-SHA256: 787926518cac0eeab83eedec6d173ed0790d6e3dbebc42e8d9bda28acf251ad5
-Section: utils
-Homepage: https://devolutions.net/remote-desktop-manager/
-Description: Centralize, Manage and Secure Remote Connections
- Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
-
-Package: remotedesktopmanager
 Version: 2026.3.3.3
 Architecture: amd64
 Maintainer: Devolutions
@@ -796,6 +797,25 @@ Size: 298465144
 MD5sum: 039024d3b21e48913fffacac528e6339
 SHA1: 6a8ff016e02cede0a0332602890951652d420484
 SHA256: 30bf0da7740aa6b5e3724d7d740ec24f6b12cb7ef5a33779018e88cab5bcf4fb
+Section: utils
+Homepage: https://devolutions.net/remote-desktop-manager/
+Description: Centralize, Manage and Secure Remote Connections
+ Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
+
+Package: remotedesktopmanager
+Version: 2027.1.0.5
+Architecture: amd64
+Maintainer: Devolutions
+Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, libudev1, xwayland
+Recommends: gnome-keyring, fuse3, libfido2-1 (>= 1.14)
+Suggests: xdotool, lsof
+Conflicts: remotedesktopmanager-em
+Replaces: remotedesktopmanager-em
+Filename: pool/noble/main/remotedesktopmanager_2027.1.0.5_noble_amd64.deb
+Size: 298464372
+MD5sum: 9060abe7fe09a1135c4f3f3ea3217023
+SHA1: e18a19e4b11f9afbe9f2f798aacc935fcc24d029
+SHA256: fd6bc4ac58fde7e12ab358828ac86457da1f2db4d8a1b7fd6d778cb0f0c28c11
 Section: utils
 Homepage: https://devolutions.net/remote-desktop-manager/
 Description: Centralize, Manage and Secure Remote Connections
