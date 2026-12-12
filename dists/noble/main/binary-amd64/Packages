@@ -874,22 +874,6 @@ Homepage: https://rustdesk.com
 Description: A remote control software.
 
 Package: scrcpy
-Version: 4.1
-Architecture: amd64
-Maintainer: DayDve <DayDve@users.noreply.github.com>
-Depends: libsdl2-2.0-0, adb
-Conflicts: scrcpy-server
-Replaces: scrcpy-server
-Filename: pool/noble/main/scrcpy_4.1_noble_amd64.deb
-Size: 10656024
-MD5sum: 36adb2cccd185afca5c20828c5334abb
-SHA1: 571622530704c46522bf5781a2af7e9aa470b916
-SHA256: 8797cef889153b97f6945e3a51a598dc5f4952ee3d9139d717664eb572b5a9d1
-Section: universe/utils
-Priority: optional
-Description: Mirror and control Android devices via USB/TCP
-
-Package: scrcpy
 Version: 5.0
 Architecture: amd64
 Maintainer: DayDve <DayDve@users.noreply.github.com>
@@ -917,6 +901,22 @@ Size: 10890146
 MD5sum: 06c7be506ad74f6dc37a310b827d56a1
 SHA1: 72279676f7d59f2721c55e01133dd92b4a0c7793
 SHA256: 4df95accb64f34f175fb03eab2fd3363a6ff83b3edb6d296c92c4943d7a0de6f
+Section: universe/utils
+Priority: optional
+Description: Mirror and control Android devices via USB/TCP
+
+Package: scrcpy
+Version: 5.1
+Architecture: amd64
+Maintainer: DayDve <DayDve@users.noreply.github.com>
+Depends: libsdl2-2.0-0, adb
+Conflicts: scrcpy-server
+Replaces: scrcpy-server
+Filename: pool/noble/main/scrcpy_5.1_noble_amd64.deb
+Size: 11007382
+MD5sum: ea1d4a2dc088af3f93e299d51433129b
+SHA1: 50ae1a154fcecfc1d4a01ed8c9b7a079ee82cd95
+SHA256: c905a24e1f7d63a9419199b68ac3cb97a9607d6462f2b9eaf2f8cd6f23a0bf88
 Section: universe/utils
 Priority: optional
 Description: Mirror and control Android devices via USB/TCP
