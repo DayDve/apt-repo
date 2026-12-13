@@ -610,25 +610,6 @@ Description: Virtual folder protocol (stash:/) for Dolphin on KDE Plasma 6
  Custom KF6 port built for KDE Neon / Noble.
 
 Package: localsend
-Version: 1.18.0+60
-Architecture: amd64
-Essential: no
-Maintainer: Tienisto <dev.tien.donam@gmail.com>
-Installed-Size: 30600
-Pre-Depends: libc6 (>= 2.31)
-Depends: libappindicator3-1 | libayatana-appindicator3-1, gir1.2-appindicator3-0.1 | gir1.2-ayatanaappindicator3-0.1, libayatana-ido3-0.4-0, xdg-user-dirs
-Filename: pool/noble/main/localsend_1.18.0_noble_amd64.deb
-Size: 24582872
-MD5sum: 46d773feaab71e310883bbe58605a0dd
-SHA1: d8ac6613151e72e941832c0f09f0bec4c81c70ef
-SHA256: dae68192ad43a59a68df06454eb5fa4e9a9f86a343fe430165efd8b18863d0f4
-Section: x11
-Priority: optional
-Homepage: https://localsend.org/
-Description: An open source cross-platform alternative to AirDrop
-Uploaders: TheGB0077 <gb.lima.dev@gmail.com>
-
-Package: localsend
 Version: 1.18.2+64
 Architecture: amd64
 Essential: no
@@ -660,6 +641,25 @@ Size: 24632546
 MD5sum: fdbaf2d2211b513cc9ef1b9a08a3243f
 SHA1: d895611052049e0b5ac3d99e9b68cfc540002ac2
 SHA256: f2cc2d1f8a2542799576e4c1cc61ed1f35c6a7dba2f375870e8500eab6fbfe66
+Section: x11
+Priority: optional
+Homepage: https://localsend.org/
+Description: An open source cross-platform alternative to AirDrop
+Uploaders: TheGB0077 <gb.lima.dev@gmail.com>
+
+Package: localsend
+Version: 1.19.1+66
+Architecture: amd64
+Essential: no
+Maintainer: Tienisto <dev.tien.donam@gmail.com>
+Installed-Size: 30600
+Pre-Depends: libc6 (>= 2.34)
+Depends: libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs
+Filename: pool/noble/main/localsend_1.19.1_noble_amd64.deb
+Size: 24667436
+MD5sum: 0f19b038f0def6d6517ad265758e121c
+SHA1: 7f0955706253e1d2b5b61683a885188a096a213e
+SHA256: 18b5973b332144b75470f1a28d51321da33ba698e286211226fe5278a0181ef8
 Section: x11
 Priority: optional
 Homepage: https://localsend.org/

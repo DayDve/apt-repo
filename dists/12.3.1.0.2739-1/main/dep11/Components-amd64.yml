@@ -425,7 +425,6 @@ Screenshots:
 Type: font
 ID: io.github.daydve.apt.fonts-noto-lite
 Package: fonts-noto-lite
-ProjectLicense: OFL-1.1
 Name:
   C: fonts-noto-lite
 Summary:
