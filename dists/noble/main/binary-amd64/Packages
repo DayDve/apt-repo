@@ -443,21 +443,6 @@ Description: Hides non-Latin/Cyrillic Noto fonts from font selection dialogs
  removed automatically via Conflicts.
 
 Package: glab
-Version: 1.135.0
-Architecture: amd64
-Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
-Installed-Size: 56360
-Depends: git
-Filename: pool/noble/main/glab_1.135.0_linux_noble_amd64.deb
-Size: 20765798
-MD5sum: c8e70ce803275457eea5ecda62893891
-SHA1: aa8173099082470c8745209a83df0e41a35d29c1
-SHA256: e2eba0ce951b1cdf96b7f7b5a81a6048df38f7ee9b62013c771cfbf9c8302a05
-Priority: optional
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-
-Package: glab
 Version: 1.136.0
 Architecture: amd64
 Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
@@ -483,6 +468,21 @@ Size: 21613348
 MD5sum: 4ee708d787c468da004b4f0c9165308a
 SHA1: d9b32e86c115b87da668932827792cc7370a1aa9
 SHA256: d6ed875a6dcb6daf4e333e17b22dbb423c364cc6565c5e96aad852f8a78625c3
+Priority: optional
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+
+Package: glab
+Version: 1.139.0
+Architecture: amd64
+Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
+Installed-Size: 58602
+Depends: git
+Filename: pool/noble/main/glab_1.139.0_linux_noble_amd64.deb
+Size: 21799146
+MD5sum: 2fbf26408d5b6b04c07c615c72077abf
+SHA1: c0469653dafd41bdb7d495a29516b9c957787ba4
+SHA256: 3d0723fc46713ffb3c51394ad74cac00e9393ede5fa279997e4a373b5a8ffa49
 Priority: optional
 Homepage: https://gitlab.com/gitlab-org/cli
 Description: An open source GitLab CLI tool
