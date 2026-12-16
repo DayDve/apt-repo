@@ -1128,6 +1128,7 @@ Provides:
 Type: addon
 ID: io.github.daydve.apt.wps-office-langpack-ru
 Package: wps-office-langpack-ru
+ProjectLicense: MIT
 Name:
   C: wps-office-langpack-ru
 Summary:
@@ -1195,7 +1196,7 @@ Icon:
   - name: wps-office
 Launchable:
   desktop-id:
-  - wps-office-et.desktop
+  - wps-office-diagnostictool.desktop
 Provides:
   binaries:
   - wps-office

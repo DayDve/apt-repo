@@ -443,21 +443,6 @@ Description: Hides non-Latin/Cyrillic Noto fonts from font selection dialogs
  removed automatically via Conflicts.
 
 Package: glab
-Version: 1.136.0
-Architecture: amd64
-Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
-Installed-Size: 56630
-Depends: git
-Filename: pool/noble/main/glab_1.136.0_linux_noble_amd64.deb
-Size: 20869516
-MD5sum: 3b1162f0d618b0945d8e7c8b53fe14ea
-SHA1: 43c66595cbf0b233b5d39a2150e29f8840dcb861
-SHA256: 5262dceed6b7de64615e02ea4f99af1613f5a607c8a10c421e5eae1225f4a450
-Priority: optional
-Homepage: https://gitlab.com/gitlab-org/cli
-Description: An open source GitLab CLI tool
-
-Package: glab
 Version: 1.138.0
 Architecture: amd64
 Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
@@ -483,6 +468,21 @@ Size: 21799146
 MD5sum: 2fbf26408d5b6b04c07c615c72077abf
 SHA1: c0469653dafd41bdb7d495a29516b9c957787ba4
 SHA256: 3d0723fc46713ffb3c51394ad74cac00e9393ede5fa279997e4a373b5a8ffa49
+Priority: optional
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: An open source GitLab CLI tool
+
+Package: glab
+Version: 1.140.0
+Architecture: amd64
+Maintainer: GitLab<contact-project+gitlab-org-cli-34675721-issue-@incoming.gitlab.com>
+Installed-Size: 58711
+Depends: git
+Filename: pool/noble/main/glab_1.140.0_linux_noble_amd64.deb
+Size: 21841450
+MD5sum: 5051a38bed58412c34928c91667b1e18
+SHA1: 6464957ae904f7193d03b0cc25b6b41fea7e27bc
+SHA256: ae615c2ab15169ab257f757732c52bf41ec884214d50281e03200bd70f2e0ede
 Priority: optional
 Homepage: https://gitlab.com/gitlab-org/cli
 Description: An open source GitLab CLI tool
@@ -1122,10 +1122,10 @@ SHA256: 0f117f315404bb3c9a9fc174a84e5fe8fc274e65883921e3ea70fff46d2b48aa
 Description: Wayland native VNC client
 
 Package: wps-office
-Version: 12.1.2.29183.AK.preread.sw+prefixed+fcitx5xwayland
+Version: 12.1.2.30327.AK.preread.sw+prefixed+fcitx5xwayland
 Architecture: amd64
 Maintainer: WPS Office Community Team <wps_linux@kingsoft.com>
-Installed-Size: 2108204
+Installed-Size: 2160564
 Depends: libc6 (>= 2.15) | libc6.1, libfreetype6 (>= 2.4),
          libcups2, libglib2.0-0, libglu1-mesa,
          libsm6, libxrender1, libfontconfig1,
@@ -1133,10 +1133,10 @@ Depends: libc6 (>= 2.15) | libc6.1, libfreetype6 (>= 2.4),
          libxkbcommon0, libxkbcommon-x11-0
 Replaces: kingsoft-office
 Filename: pool/noble/main/wps-office.deb
-Size: 562326332
-MD5sum: 84160238731d3911c0b239d16ba25f34
-SHA1: b4a48e3cac15b80090f184ba7f1ab78c63d8b596
-SHA256: 380040864bca2780009e3577e20b452dd917889265d801260c2bfd13f0b47779
+Size: 574429420
+MD5sum: 545250f34fd9cd40349792f2dc31ef26
+SHA1: 3a69ddbc90632c5ba7c01d6ab411bfa328a7cfa9
+SHA256: 4f4bca267dc7c0e70931ca00cf45d12bea50820d7aace7a0f641c11a0b46400a
 Section: editors
 Priority: optional
 Multi-Arch: foreign
