@@ -6,18 +6,39 @@ ARG APP_VERSION
 
 WORKDIR /build
 
+# centos_env:latest is built from tdesktop dev, so the cmake submodule (cmake_helpers) must
+# match tdesktop dev, not AyuGram's older pin. cmake_helpers builds some ThirdParty libraries
+# from its own source lists (hunspell, lz4, ...), so those submodules follow tdesktop too.
+# The list is taken from what cmake references; lib_*, codegen and tgcalls stay AyuGram's.
 RUN git clone --depth 1 --branch dev \
     https://github.com/AyuGram/AyuGramDesktop.git src \
  && cd src \
  && git submodule update --init --recursive --depth 1 \
  && git clone --depth 1 --filter=blob:none --no-checkout \
     https://github.com/telegramdesktop/tdesktop.git /tmp/tdesktop \
- && CMAKE_SHA=$(git -C /tmp/tdesktop ls-tree HEAD cmake | awk '{print $3}') \
- && rm -rf /tmp/tdesktop \
- && git -C cmake fetch --depth 1 origin "$CMAKE_SHA" \
- && git -C cmake checkout "$CMAKE_SHA"
+ && sync_with_tdesktop() { \
+      local sha; \
+      sha=$(git -C /tmp/tdesktop ls-tree HEAD "$1" | awk '$2 == "commit" {print $3}'); \
+      if [ -z "$sha" ] || [ ! -e "$1/.git" ] || [ "$sha" = "$(git -C "$1" rev-parse HEAD)" ]; then return 0; fi; \
+      echo "sync $1 -> $sha"; \
+      git -C "$1" fetch --depth 1 origin "$sha" \
+        && git -C "$1" checkout -q "$sha" \
+        && git -C "$1" submodule update --init --recursive --depth 1; \
+    } \
+ && sync_with_tdesktop cmake \
+ && for dir in Telegram/ThirdParty/*/; do \
+      name=$(basename "$dir"); \
+      if grep -rqE "(ThirdParty|third_party_loc\})/${name}\b" cmake; then \
+        sync_with_tdesktop "Telegram/ThirdParty/${name}" || exit 1; \
+      fi; \
+    done \
+ && rm -rf /tmp/tdesktop
 
 RUN chown -R user:user /build
+
+# The image points CARGO_HOME at /usr/src/tdesktop/.cargo (tdesktop mounts its sources there),
+# which does not exist and is not writable by `user`: keep cargo's registry in the build dir
+ENV CARGO_HOME=/build/.cargo
 
 RUN su user -c ' \
       cd /build/src && \
