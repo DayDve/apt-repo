@@ -765,25 +765,6 @@ Description: Rclone - "rsync for cloud storage"
  of other useful things.
 
 Package: remotedesktopmanager
-Version: 2027.1.0.4
-Architecture: amd64
-Maintainer: Devolutions
-Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, libudev1, xwayland
-Recommends: gnome-keyring, fuse3, libfido2-1 (>= 1.14)
-Suggests: xdotool, lsof
-Conflicts: remotedesktopmanager-em
-Replaces: remotedesktopmanager-em
-Filename: pool/noble/main/remotedesktopmanager_2027.1.0.4_noble_amd64.deb
-Size: 298465144
-MD5sum: 039024d3b21e48913fffacac528e6339
-SHA1: 6a8ff016e02cede0a0332602890951652d420484
-SHA256: 30bf0da7740aa6b5e3724d7d740ec24f6b12cb7ef5a33779018e88cab5bcf4fb
-Section: utils
-Homepage: https://devolutions.net/remote-desktop-manager/
-Description: Centralize, Manage and Secure Remote Connections
- Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
-
-Package: remotedesktopmanager
 Version: 2027.1.0.5
 Architecture: amd64
 Maintainer: Devolutions
@@ -816,6 +797,25 @@ Size: 303622020
 MD5sum: 446ad1fc11104c2037d5109fe376d2d2
 SHA1: 4de88ecbf99d4b6a66f848c3652c52868a6a052a
 SHA256: 5899f5bdd21679d0637b9f2df13bd5df01ded4057decfd7dde0c976487654503
+Section: utils
+Homepage: https://devolutions.net/remote-desktop-manager/
+Description: Centralize, Manage and Secure Remote Connections
+ Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
+
+Package: remotedesktopmanager
+Version: 2027.1.1.2
+Architecture: amd64
+Maintainer: Devolutions
+Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, libudev1, xwayland
+Recommends: gnome-keyring, fuse3, libfido2-1 (>= 1.14)
+Suggests: xdotool, lsof
+Conflicts: remotedesktopmanager-em
+Replaces: remotedesktopmanager-em
+Filename: pool/noble/main/remotedesktopmanager_2027.1.1.2_noble_amd64.deb
+Size: 303617636
+MD5sum: 67146515029231e70f5acde2cf351522
+SHA1: 8ca6de238fc933d4573a12294fb2c5b6ea5fa6f4
+SHA256: cdfef78e41a23e8d50ba0f02eb52a92762ce0141f683aa6377287e18c491c38d
 Section: utils
 Homepage: https://devolutions.net/remote-desktop-manager/
 Description: Centralize, Manage and Secure Remote Connections
