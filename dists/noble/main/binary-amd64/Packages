@@ -119,26 +119,6 @@ Description: Btrfs deduplication daemon
  reflinks and stable file handles.
 
 Package: bitwarden
-Version: 2026.10.4
-Architecture: amd64
-Maintainer: Bitwarden Inc. <hello@bitwarden.com>
-Installed-Size: 668560
-Depends: libnotify4, libxtst6, libnss3, libxss1
-Recommends: libappindicator3-1
-Filename: pool/noble/main/bitwarden_2026.10.4_noble_amd64.deb
-Size: 163692848
-MD5sum: 45b56c0f9ffc1828969ffa2fc1981a7e
-SHA1: 648a4cbeb5f3fc8a6304f5858d881d4dff2a3ade
-SHA256: a45a34a20a9d5becbb1c710851717583ad578597d10fbd2bd57fe597f7625f41
-Section: default
-Priority: optional
-Homepage: https://bitwarden.com
-Description: A secure and free password manager for all of your devices.
-  A secure and free password manager for all of your devices.
-License: GPL-3.0
-Vendor: Bitwarden Inc. <hello@bitwarden.com>
-
-Package: bitwarden
 Version: 2026.11.0
 Architecture: amd64
 Maintainer: Bitwarden Inc. <hello@bitwarden.com>
@@ -170,6 +150,26 @@ Size: 130167776
 MD5sum: 114f8b9485b27d4c8400392792953270
 SHA1: d30141103f367c8a15c0d6febb3bd13489c61550
 SHA256: 88702df2638fd9f2c63790f54a257cec3e28ce12896f3803a4321837fb1a024e
+Section: default
+Priority: optional
+Homepage: https://bitwarden.com
+Description: A secure and free password manager for all of your devices.
+  A secure and free password manager for all of your devices.
+License: GPL-3.0
+Vendor: Bitwarden Inc. <hello@bitwarden.com>
+
+Package: bitwarden
+Version: 2026.11.2
+Architecture: amd64
+Maintainer: Bitwarden Inc. <hello@bitwarden.com>
+Installed-Size: 400228
+Depends: libnotify4, libxtst6, libnss3, libxss1
+Recommends: libappindicator3-1
+Filename: pool/noble/main/bitwarden_2026.11.2_noble_amd64.deb
+Size: 130131380
+MD5sum: 535dbf49a0e1ec5950db1c2c85911126
+SHA1: 9377bcca7d183503ee4f8081d6ae4cee466aaa79
+SHA256: 5fa48713d33cf6e7f70c278db67a0db05b07b8c46d80220a546841dffb39f519
 Section: default
 Priority: optional
 Homepage: https://bitwarden.com

@@ -54,8 +54,8 @@
   "name": "bitwarden",
   "description": "Open source password manager (desktop app)",
   "source": "https://github.com/bitwarden/clients",
-  "version": "2026.11.1",
-  "updated": "2026-12-10T22:52:09Z",
+  "version": "2026.11.2",
+  "updated": "2026-12-17T21:42:55Z",
   "added": "2026-11-06T12:02:22Z",
   "icon": "/icons/bitwarden.png",
   "screenshots": [
