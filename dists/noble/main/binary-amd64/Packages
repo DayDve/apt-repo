@@ -707,6 +707,26 @@ Description:
 License: UNLICENSED
 Vendor: Dynalist Inc.
 
+Package: obsidian
+Version: 1.16.2
+Architecture: amd64
+Maintainer: Dynalist Inc.
+Installed-Size: 305497
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: pool/noble/main/obsidian_1.16.2_noble_amd64.deb
+Size: 107992072
+MD5sum: 242c339b460e202b71abdf01440c0b16
+SHA1: 744d7d7cf444c2847f6e5bbd27a04a5b528c543c
+SHA256: e9423adc37eda5fd60abb335a4c3b5e008c204ec90dfb59b7ab68dc557bcaeaf
+Section: default
+Priority: optional
+Homepage: https://obsidian.md
+Description:
+  Obsidian
+License: UNLICENSED
+Vendor: Dynalist Inc.
+
 Package: rclone
 Version: 1.75.2
 Architecture: amd64
@@ -765,25 +785,6 @@ Description: Rclone - "rsync for cloud storage"
  of other useful things.
 
 Package: remotedesktopmanager
-Version: 2027.1.0.5
-Architecture: amd64
-Maintainer: Devolutions
-Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, libudev1, xwayland
-Recommends: gnome-keyring, fuse3, libfido2-1 (>= 1.14)
-Suggests: xdotool, lsof
-Conflicts: remotedesktopmanager-em
-Replaces: remotedesktopmanager-em
-Filename: pool/noble/main/remotedesktopmanager_2027.1.0.5_noble_amd64.deb
-Size: 298464372
-MD5sum: 9060abe7fe09a1135c4f3f3ea3217023
-SHA1: e18a19e4b11f9afbe9f2f798aacc935fcc24d029
-SHA256: fd6bc4ac58fde7e12ab358828ac86457da1f2db4d8a1b7fd6d778cb0f0c28c11
-Section: utils
-Homepage: https://devolutions.net/remote-desktop-manager/
-Description: Centralize, Manage and Secure Remote Connections
- Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
-
-Package: remotedesktopmanager
 Version: 2027.1.1.1
 Architecture: amd64
 Maintainer: Devolutions
@@ -816,6 +817,25 @@ Size: 303617636
 MD5sum: 67146515029231e70f5acde2cf351522
 SHA1: 8ca6de238fc933d4573a12294fb2c5b6ea5fa6f4
 SHA256: cdfef78e41a23e8d50ba0f02eb52a92762ce0141f683aa6377287e18c491c38d
+Section: utils
+Homepage: https://devolutions.net/remote-desktop-manager/
+Description: Centralize, Manage and Secure Remote Connections
+ Remote Desktop Manager (RDM) centralizes all remote connections on a single platform that is securely shared between users and across the entire team. With support for hundreds of integrated technologies — including multiple protocols and VPNs — along with built-in enterprise-grade password management tools, global and granular-level access controls, and robust mobile apps to complement desktop clients for Windows and Mac, RDM is a IT toolbox for remote access. RDM empowers IT departments to drive security, speed and productivity throughout the organization, while reducing inefficiency, cost and risk.
+
+Package: remotedesktopmanager
+Version: 2027.1.1.3
+Architecture: amd64
+Maintainer: Devolutions
+Depends: libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37, ca-certificates, libsecret-1-0, libudev1, xwayland
+Recommends: gnome-keyring, fuse3, libfido2-1 (>= 1.14)
+Suggests: xdotool, lsof
+Conflicts: remotedesktopmanager-em
+Replaces: remotedesktopmanager-em
+Filename: pool/noble/main/remotedesktopmanager_2027.1.1.3_noble_amd64.deb
+Size: 303638340
+MD5sum: a954bfc49c8c924a012649e78c6045e5
+SHA1: a49cf6ca539c1af9aadf14f9771cd1a5c6d22eeb
+SHA256: b5757ab2b05ac3c4a14cc4ef2fa0baa68d7748ba740c261babe774c7824d71fd
 Section: utils
 Homepage: https://devolutions.net/remote-desktop-manager/
 Description: Centralize, Manage and Secure Remote Connections
@@ -874,22 +894,6 @@ Homepage: https://rustdesk.com
 Description: A remote control software.
 
 Package: scrcpy
-Version: 5.0
-Architecture: amd64
-Maintainer: DayDve <DayDve@users.noreply.github.com>
-Depends: libsdl2-2.0-0, adb
-Conflicts: scrcpy-server
-Replaces: scrcpy-server
-Filename: pool/noble/main/scrcpy_5.0_noble_amd64.deb
-Size: 10892874
-MD5sum: b135075749ddf5e66b3d7977409b9216
-SHA1: a09bd4d56f61dd2c8b5459e1592a99e4f358c968
-SHA256: bac6751097c8852b7df6edfbd6f8cb605ba16a2b4b1ed0ac4bbdfd9f56bcd28b
-Section: universe/utils
-Priority: optional
-Description: Mirror and control Android devices via USB/TCP
-
-Package: scrcpy
 Version: 5.0.1
 Architecture: amd64
 Maintainer: DayDve <DayDve@users.noreply.github.com>
@@ -917,6 +921,22 @@ Size: 11007382
 MD5sum: ea1d4a2dc088af3f93e299d51433129b
 SHA1: 50ae1a154fcecfc1d4a01ed8c9b7a079ee82cd95
 SHA256: c905a24e1f7d63a9419199b68ac3cb97a9607d6462f2b9eaf2f8cd6f23a0bf88
+Section: universe/utils
+Priority: optional
+Description: Mirror and control Android devices via USB/TCP
+
+Package: scrcpy
+Version: 5.2
+Architecture: amd64
+Maintainer: DayDve <DayDve@users.noreply.github.com>
+Depends: libsdl2-2.0-0, adb
+Conflicts: scrcpy-server
+Replaces: scrcpy-server
+Filename: pool/noble/main/scrcpy_5.2_noble_amd64.deb
+Size: 11006530
+MD5sum: eabcf938c7a3894b16c3cd843d6d80fb
+SHA1: c21b035c6974bfd4520265fc01fc686b3e1eca6e
+SHA256: 1407d51ad433e6d47f8bed9553ac26874d492c64e8b6e0f32c98727276e4f27a
 Section: universe/utils
 Priority: optional
 Description: Mirror and control Android devices via USB/TCP
