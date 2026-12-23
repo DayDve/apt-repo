@@ -403,8 +403,8 @@
   "name": "wlvncc",
   "description": "Wayland native VNC client",
   "source": "https://github.com/any1/wlvncc",
-  "version": "0.1.0-150-gcc0abf8-1",
-  "updated": "2026-04-29T08:27:19Z",
+  "version": "0.1.0-151-g25a3a6f-1",
+  "updated": "2026-12-23T17:11:40Z",
   "added": "2026-07-15T18:00:46Z",
   "longDescription": "`wlvncc` allows you to connect to and control remote VNC servers natively within a Wayland desktop environment without relying on XWayland. Built using `pixman` and `libxkbcommon`, it provides a lightweight remote desktop viewing experience with proper input handling. It is a minimalist command-line client ideal for users who want a simple, native tool to access remote machines on Wayland compositors.",
   "categories": [

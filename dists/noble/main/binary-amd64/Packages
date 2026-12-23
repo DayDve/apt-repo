@@ -1141,6 +1141,19 @@ SHA1: 43112b7a735a140dc8329d07d856fb11bdce9f8e
 SHA256: 0f117f315404bb3c9a9fc174a84e5fe8fc274e65883921e3ea70fff46d2b48aa
 Description: Wayland native VNC client
 
+Package: wlvncc
+Version: 0.1.0-151-g25a3a6f-1
+Architecture: amd64
+Maintainer: DayDve <DayDve@users.noreply.github.com>
+Installed-Size: 340
+Depends: libc6, libdrm2, libwayland-client0, libwayland-cursor0, libxkbcommon0, libpixman-1-0, libgbm1, libgnutls30, libgcrypt20, libsasl2-2, libjpeg8, libpng16-16t64, liblzo2-2, zlib1g, libegl1, libgles2, libavcodec60, libavutil58
+Filename: pool/noble/main/wlvncc_0.1.0-151-g25a3a6f-1_noble_amd64.deb
+Size: 78616
+MD5sum: dc54a30db5f7f6d7fe1e7817444dd8ca
+SHA1: 7f87b0e562548a0f088d0cee53fe41e3f53d3515
+SHA256: 8b780b2bb0b0b094abec60e2ec46e17b03e9ba8c50ffd2d0d0a10b9b4f113a40
+Description: Wayland native VNC client
+
 Package: wps-office
 Version: 12.1.2.30327.AK.preread.sw+prefixed+fcitx5xwayland
 Architecture: amd64
