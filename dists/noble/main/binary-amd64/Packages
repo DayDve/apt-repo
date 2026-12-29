@@ -1041,31 +1041,6 @@ Description: Viber for Desktop.
  Viber for Desktop syncs your contacts, messages and call history with your mobile device.
 
 Package: winegui
-Version: 4.5.1-1~ubuntu24.04.1
-Architecture: amd64
-Maintainer: Melroy van den Berg <melroy@melroy.org>
-Installed-Size: 14713
-Depends: libgtkmm-4.0-0, cabextract, unzip, 7zip, wget, zenity, xz-utils, util-linux, python3 (>= 3.10), ca-certificates
-Suggests: libvulkan1, libvulkan1:i386, mesa-vulkan-drivers, mesa-vulkan-drivers:i386
-Filename: pool/noble/main/winegui_4.5.1_noble_amd64.deb
-Size: 5909542
-MD5sum: ece594bbbe1fb7fdf751618e6ffcd50c
-SHA1: 9097a22911f3315a8e2ecf526c32005967cb227f
-SHA256: 30524068ee5da9d5fbe77772ce80091f22855d98f05e6b917b9c4151292fba3b
-Section: utils
-Priority: optional
-Homepage: https://winegui.melroy.org
-Description: WineGUI is a user-friendly WINE graphical interface
- WineGUI is a friendly interface for Wine. Allowing you to easily manage your Wine machines/bottles.
- .
- WineGUI contains many features and conveniences, including but not limited to:
- easy step-by-step wizard for creating a new machine, built-in application list, editing machines and configure your machine with a single click.
- .
- Plus so much more!
- .
- Code archive at: https://gitlab.melroy.org/melroy/winegui.
-
-Package: winegui
 Version: 4.5.2-1~ubuntu24.04.1
 Architecture: amd64
 Maintainer: Melroy van den Berg <melroy@melroy.org>
@@ -1102,6 +1077,31 @@ Size: 6142120
 MD5sum: 8e7cf511f2a0692b63aa71bcfca5ed16
 SHA1: c372ec001d4d3ed61b8d0200145968a705c29cb0
 SHA256: 6b1f742275efac0bc0da131269b447d881205e80d69995319646e15479b7c116
+Section: utils
+Priority: optional
+Homepage: https://winegui.melroy.org
+Description: WineGUI is a user-friendly WINE graphical interface
+ WineGUI is a friendly interface for Wine. Allowing you to easily manage your Wine machines/bottles.
+ .
+ WineGUI contains many features and conveniences, including but not limited to:
+ easy step-by-step wizard for creating a new machine, built-in application list, editing machines and configure your machine with a single click.
+ .
+ Plus so much more!
+ .
+ Code archive at: https://gitlab.melroy.org/melroy/winegui.
+
+Package: winegui
+Version: 5.1.0-1~ubuntu24.04.1
+Architecture: amd64
+Maintainer: Melroy van den Berg <melroy@melroy.org>
+Installed-Size: 15472
+Depends: libgtkmm-4.0-0, libadwaita-1-0 (>= 1.4), cabextract, unzip, 7zip, wget, zenity, xz-utils, util-linux, python3 (>= 3.10), ca-certificates
+Suggests: libvulkan1, libvulkan1:i386, mesa-vulkan-drivers, mesa-vulkan-drivers:i386
+Filename: pool/noble/main/winegui_5.1.0_noble_amd64.deb
+Size: 6180548
+MD5sum: 91c8b63733922064c10bf56746a6f455
+SHA1: d4d3d3f6d06bfd781c4e0553b54dd4d3d2bc66dc
+SHA256: 0f85c89af082cf74c305c1348e276eab0cdda8be71d7667b0cf666ecfabcf71d
 Section: utils
 Priority: optional
 Homepage: https://winegui.melroy.org
