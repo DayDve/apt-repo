@@ -56,21 +56,6 @@ Description: Spaced repetition flashcard program
  your time working on exactly the cards you are struggling with.
 
 Package: ayugram
-Version: 7.2.9-3183-gb4ae06c
-Architecture: amd64
-Maintainer: DayDve <DayDve@users.noreply.github.com>
-Depends: libc6, ca-certificates
-Filename: pool/noble/main/ayugram_7.2.9-3183-gb4ae06c_noble_amd64.deb
-Size: 115478576
-MD5sum: 1341ec4abbbdfab403c7cf51db3ad4cf
-SHA1: 0e253fb8b792e1bce5322466f1df40ae025c137f
-SHA256: 2f2f9b946aa317afa4e333ffa8a8704c9edd8f0367f77377ff69af05ebb94a16
-Section: net
-Priority: optional
-Description: AyuGram Desktop
- ToS breaking Telegram client with enhanced features.
-
-Package: ayugram
 Version: 7.2.9-4436-gfaba7ee
 Architecture: amd64
 Maintainer: DayDve <DayDve@users.noreply.github.com>
@@ -95,6 +80,21 @@ Size: 118011798
 MD5sum: 4942e95ac305a7548869d994d1872b27
 SHA1: 1fdf9898f1348ca989bc3ebe34eebb47e69d8346
 SHA256: b8518c4c17d4d28612d5d783507cb3e3f9c3632701d67ef4e5198bad644d7285
+Section: net
+Priority: optional
+Description: AyuGram Desktop
+ ToS breaking Telegram client with enhanced features.
+
+Package: ayugram
+Version: 7.6.0-0-g56b7130
+Architecture: amd64
+Maintainer: DayDve <DayDve@users.noreply.github.com>
+Depends: libc6, ca-certificates
+Filename: pool/noble/main/ayugram_7.6.0-0-g56b7130_noble_amd64.deb
+Size: 118011718
+MD5sum: acb25ddceb30e75fee13e8b085a2e515
+SHA1: 12e290ab1d1853e8e710233f689cb1601490576f
+SHA256: 32011f25a997b4a3c63ef11261825bd12402b70d3028b4a4aa7d2fb0fe949f76
 Section: net
 Priority: optional
 Description: AyuGram Desktop
